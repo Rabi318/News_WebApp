@@ -1,7 +1,7 @@
 import NewsCard from "./NewCard";
 
 const NewsList = ({ articles }) => {
-  if (!articles.length) {
+  if (!articles || articles.length === 0) {
     return (
       <p className="text-center text-gray-600 mt-10">No articles found.</p>
     );

@@ -19,7 +19,7 @@ const Home = () => {
   ) => {
     setLoading(true);
     const data = await fetchTopHeadlines(newCategory, newCountry, newPage);
-    setArticles(newPage === 1 ? data : [...articles, ...data]);
+    setArticles(newPage === 1 ? data || [] : [...articles, ...(data || [])]);
     setLoading(false);
   };
 
@@ -28,7 +28,7 @@ const Home = () => {
     setPage(newPage);
     setLoading(true);
     const data = await searchNews(searchQuery, newPage);
-    setArticles(newPage === 1 ? data : [...articles, ...data]);
+    setArticles(newPage === 1 ? data || [] : [...articles, ...(data || [])]);
     setLoading(false);
   };
 
