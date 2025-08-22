@@ -1,12 +1,36 @@
-# React + Vite
+# 📰 News Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully functional **News Website** built with **React + TailwindCSS**, fetching live news using [NewsAPI](https://newsapi.org/).  
+Includes categories, search, country filter, and infinite scroll for smooth browsing.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 📌 **Responsive Navbar** with categories:
+  - Business, Sports, Technology, Health, Entertainment, Science
+- 🔍 **Search Bar** → search news by keywords
+- 🌎 **Country Filter** → choose region (US, IN, UK, etc.)
+- 📰 **News Cards** → show:
+  - Image (with fallback placeholder)
+  - Title
+  - Description
+  - Author
+  - Published Date
+  - Link to full article
+- ♾️ **Infinite Scroll** → load more articles dynamically
+- 📱 **Fully Responsive** → works across mobile, tablet, and desktop
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ⚙️ Tech Stack
+
+- **React** (Frontend framework)
+- **Tailwind CSS** (Styling)
+- **React Infinite Scroll Component** (for infinite scroll)
+- **Lucide React** (for icons)
+- **Netlify Functions** (optional backend proxy for NewsAPI)
+
+---
+
+## The Project is working fine on the locally but it show cors error on the deployed link so it is unable to find the articles
